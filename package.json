@@ -1,0 +1,21 @@
+{
+  "name": "solana-agent-subscription-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Usage-metered AI agent subscription demo for Solana native subscriptions and allowances.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "node dist/demo.js",
+    "test": "node dist/test.js",
+    "validate": "npm run build && npm run demo && npm run test"
+  },
+  "dependencies": {
+    "@solana/kit": "6.10.0",
+    "@solana/subscriptions": "0.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  }
+}
